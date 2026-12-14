@@ -1,0 +1,12 @@
+{
+  "Wide shot": "(wide shot:1.15), full figure with ample surrounding space",
+  "Full body": "(full body shot:1.22), entire figure from head to feet within frame",
+  "Knees up": "(knee-up shot:1.18), framed from knees to top of head",
+  "Mid-thigh up": "(mid-thigh up shot:1.18), framed from mid-thigh to top of head",
+  "Hips up": "(hips-up shot:1.18), head to hips in frame",
+  "Waist up": "(waist-up shot:1.20), framed from waist to top of head",
+  "Chest up": "(chest-up portrait:1.18), head and upper chest in frame",
+  "Head and shoulders": "(head and shoulders portrait:1.18)",
+  "Face close-up": "(close-up portrait:1.20), entire face filling the frame",
+  "Extreme close-up": "(extreme facial close-up:1.22), tight crop from forehead to chin"
+}

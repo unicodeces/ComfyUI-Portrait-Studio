@@ -1,0 +1,17 @@
+{
+  "Natural": "natural photography, lifelike textures, neutral color rendering",
+  "Smartphone": "(candid smartphone photography:1.10)",
+  "Analog film": "35mm film photography, (subtle film grain:1.15)",
+  "Editorial": "(fashion editorial photography:1.10), polished magazine finish",
+  "Commercial": "commercial photography, clean high-definition finish",
+  "Cinematic": "cinematic still, (film color grading:1.15)",
+  "Black and white": "black and white photography, (monochrome:1.25)",
+  "Vintage": "(vintage photography:1.15), faded colors",
+  "Messaging app photo": "(compressed phone snapshot:1.20), reduced fine detail, mild JPEG blocking, slightly softened edges, everyday candid look",
+  "Older smartphone": "(early 2010s smartphone snapshot:1.25), soft focus, muted colors, limited dynamic range, (visible sensor noise:1.15), slight JPEG compression",
+  "Early front camera": "(low-resolution early smartphone front camera:1.25), soft fine detail, slightly washed colors, small sensor noise, casual unedited photo",
+  "High ISO phone": "smartphone photography, high ISO, (strong luminance grain and color noise:1.25), slight motion softness",
+  "Unfiltered phone": "(unedited smartphone snapshot:1.15), subtle digital sharpening, imperfect exposure",
+  "Neon colors": "(vivid magenta and cyan color grading:1.15)",
+  "iPhone portrait mode": "iPhone Portrait mode photography, subject in sharp focus, (softly blurred background:1.20), natural depth falloff, subtle bokeh"
+}

@@ -1,0 +1,22 @@
+{
+  "Natural": "natural ambient light, balanced exposure, soft shadows",
+  "Window light": "(side light coming through a window:1.10), gradual shadow falloff",
+  "Bright direct light": "(bright direct light:1.05), crisp highlights, defined shadows",
+  "Diffused light": "(diffuse light:1.10), soft even illumination, low shadow contrast",
+  "Golden light": "(low-angle golden light:1.15), long soft shadows, warm rim light",
+  "Dim ambient light": "(very low ambient light:1.25), deep shadows, faint reflected light",
+  "Lights off": "(ambient lights switched off:1.30), near darkness, deep background shadows",
+  "Bedside lamp": "(dim warm lamplight from one side:1.15), gentle light falloff",
+  "Ceiling light": "(overhead domestic ceiling light:1.10), soft downward shadows",
+  "Phone flash": "(direct phone flash:1.20), sharp frontal highlights, dark background falloff",
+  "Strong flash": "(intense frontal flash:1.25), bright specular highlights, hard cast shadows",
+  "Phone screen": "(faint cool screen glow from below:1.20), rapid light falloff",
+  "Television": "(uneven cool television glow:1.20), diffuse reflected highlights",
+  "RGB LEDs": "(colored LED accent lighting:1.20), contrasting side lights",
+  "Vanity light": "(bright neutral white vanity lighting:1.10), even frontal illumination",
+  "Streetlight": "(overhead streetlamp glow:1.15), pools of light, deep directional shadows",
+  "Soft cool light": "(soft cool directional light:1.20), faint cool edge highlights, low ambient illumination",
+  "Direct flash": "(direct on-camera flash:1.20), crisp shadows",
+  "Screen flash": "(smartphone screen flash:1.15), soft cool frontal highlights",
+  "No flash": "ambient light only, (without flash:1.25)"
+}

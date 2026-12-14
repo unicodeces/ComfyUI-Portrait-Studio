@@ -1,0 +1,17 @@
+{
+  "Eye level": "eye-level camera angle",
+  "Slightly high": "(camera slightly above eye level angled gently downwards:1.15)",
+  "High": "(high angle shot:1.22), camera looking down from above",
+  "Overhead": "(overhead shot:1.25), camera pointing straight down",
+  "Slightly low": "(camera slightly below eye level angled gently upwards:1.15)",
+  "Low": "(low angle shot:1.22), camera looking up from below",
+  "Ground level": "(ground-level camera looking upwards:1.23)",
+  "Three-quarter": "(oblique camera angle:1.18), three-quarter view",
+  "High diagonal": "(high oblique camera angle:1.20), three-quarter view from above",
+  "Low diagonal": "(low oblique camera angle:1.20), three-quarter view from below",
+  "Dutch tilt": "(Dutch angle:1.18), tilted horizon",
+  "Front": "(straight-on camera angle:1.16)",
+  "Side": "(side view:1.18)",
+  "Rear": "(rear view:1.16)",
+  "Rear three-quarter": "(three-quarter rear view:1.16)"
+}

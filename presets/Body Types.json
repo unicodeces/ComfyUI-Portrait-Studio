@@ -1,0 +1,16 @@
+{
+  "Very slim": "very slim build, slender frame",
+  "Slim": "slim body, slender figure",
+  "Slim and toned": "(slim toned body:1.10), subtle muscle definition",
+  "Average": "average build, natural body proportions",
+  "Average and toned": "medium build, toned physique",
+  "Curvy": "(curvy figure:1.10), defined waist",
+  "Hourglass": "(hourglass figure:1.14), defined waist, wide hips",
+  "Athletic": "(athletic body:1.10), fit physique",
+  "Muscular": "(muscular physique:1.10), defined muscles",
+  "Full figured": "(full-figured body:1.12), soft curves",
+  "Plus size": "(plus-size build:1.12), fuller body proportions",
+  "Large": "(large body:1.10), natural proportions",
+  "Petite": "(petite build:1.12), small frame",
+  "Tall and slim": "(tall stature:1.10), long legs, slim figure"
+}
