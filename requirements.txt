@@ -1,0 +1,3 @@
+# The included extension uses ComfyUI and Python's standard library.
+# Install external node packs and model assets separately as listed in REQUIREMENTS.md.
+# Desktop preset manager requires Tkinter (not a pip package).
